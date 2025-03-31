@@ -22,11 +22,7 @@ const sections = [
       },
       { id: 'engineering', type: 'checkbox', label: 'Engineering Badge' },
       { id: 'ouroboros', type: 'checkbox', label: 'Ouroboros Unlocked' },
-      {
-        id: 'test',
-        type: 'checkbox',
-         label: 'TEST',
-      },
+      { id: 'test', type: 'checkbox', label: 'TEST' },
     ],
   },
   {
