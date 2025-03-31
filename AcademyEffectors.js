@@ -391,6 +391,9 @@ academyEffectorPortal.pages.default.dataLinkage = {
   set sekhur5(value) {
     playerData.loopMods.sekhur5 = value
   },
+  set wastamc(value) {
+    playerData.loopMods.wastamc = value
+  },
 
   get playerlevel() {
     return playerData.level
@@ -421,6 +424,9 @@ academyEffectorPortal.pages.default.dataLinkage = {
   },
   get sekhur5() {
     return playerData.loopMods.sekhur5
+  },
+  get wastamc() {
+    return playerData.loopMods.wastamc
   },
 
   set zeuscrew(value) {
