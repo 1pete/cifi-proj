@@ -494,37 +494,37 @@ academyEffectorPortal.pages.default.dataLinkage = {
     playerData.shardMilestones[28] = value
   },
   set mission1(value) {
-    playerData.research.mission[0] = value
+    playerData.research[0] = value
   },
   set mission2(value) {
-    playerData.research.mission[1] = value
+    playerData.research[1] = value
   },
   set mission3(value) {
-    playerData.research.mission[2] = value
+    playerData.research[2] = value
   },
   set mission4(value) {
-    playerData.research.mission[3] = value
+    playerData.research[3] = value
   },
   set mission5(value) {
-    playerData.research.mission[4] = value
+    playerData.research[4] = value
   },
   set perfection1(value) {
-    playerData.research.perfection[0] = value
+    playerData.research[5] = value
   },
   set perfection2(value) {
-    playerData.research.perfection[1] = value
+    playerData.research[6] = value
   },
   set perfection3(value) {
-    playerData.research.perfection[2] = value
+    playerData.research[7] = value
   },
   set perfection4(value) {
-    playerData.research.perfection[3] = value
+    playerData.research[8] = value
   },
   set construction1(value) {
-    playerData.research.construction[0] = value
+    playerData.research[9] = value
   },
   set construction2(value) {
-    playerData.research.construction[1] = value
+    playerData.research[10] = value
   },
   set specialmats(value) {
     playerData.diamonds.special.materials = value
