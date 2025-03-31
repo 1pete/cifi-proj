@@ -348,7 +348,8 @@ const sections = [
         type: 'number',
         label: 'Creation Gem Node #3 Bonus',
       },
-      //-------------------------------------------------------
+
+      
       {
         id: 'wastamc',
         type: 'number',
@@ -357,7 +358,8 @@ const sections = [
         text: '/ 1',
         isWastamc: true,
       },
-      //-------------------------------------------------------
+
+      
     ],
   },
 ]
