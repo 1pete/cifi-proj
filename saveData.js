@@ -46,6 +46,7 @@ const blankPlayer = {
     looping: 0, // Mission Materials *= pow(0.0002 * [Looping] + 1, [Loops Filled])
     productivity: 0, // Mission Speed *= pow(1.1, [Productivity]), Mission Materials *= pow(0.002 * [Productivity] + 1, [Player Level])
     sekhur5: 0, // Mission Materials *= 1.25
+    TEST: 0,
   },
   shardMilestones: [
     0, // (01) Alpha
