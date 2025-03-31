@@ -22,6 +22,11 @@ const sections = [
       },
       { id: 'engineering', type: 'checkbox', label: 'Engineering Badge' },
       { id: 'ouroboros', type: 'checkbox', label: 'Ouroboros Unlocked' },
+      {
+        id: 'test',
+        type: 'checkbox',
+         label: 'TEST',
+      },
     ],
   },
   {
@@ -109,11 +114,7 @@ const sections = [
           cost: 'e1020 mp',
         },
       },
-      {
-        id: 'test',
-        type: 'checkbox',
-         label: 'TEST'  
-      },
+      
       {
         id: 'looping',
         type: 'number',
