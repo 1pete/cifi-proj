@@ -245,7 +245,7 @@ const sections = [
         id: 'mission2',
         type: 'select',
         label: 'Research 55',
-        maxLevel: 6,
+        maxLevel: 7,
         text: 'Material:  Lv2 x1.75, Lv4 x1.75, Lv6 x1.75',
         textClassName: 'font-normal',
       },
