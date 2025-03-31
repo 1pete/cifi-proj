@@ -137,7 +137,7 @@ const sections = [
         label: 'WastaMC',
         max: 1,
         text: '/ 1',
-        isWastamc: true,
+        //isWastamc: true,
       },
     ],
   },
