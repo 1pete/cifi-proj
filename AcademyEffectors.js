@@ -134,7 +134,7 @@ const sections = [
       {
         id: 'wastamc',
         type: 'number',
-        label: 'Wasta Mission Catalogue',
+        label: 'WastaMC',
         max: 1,
         text: '/ 1',
         isWastamc: true,
