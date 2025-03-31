@@ -110,6 +110,11 @@ const sections = [
         },
       },
       {
+        id: 'test',
+        type: 'checkbox',
+         label: 'TEST'  
+      },
+      {
         id: 'looping',
         type: 'number',
         label: 'Rule of Looping',
