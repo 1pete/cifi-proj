@@ -233,6 +233,14 @@ const sections = [
   {
     name: 'Research',
     children: [
+       {
+        id: 'mission111',
+        type: 'select',
+        label: 'Research XXXX',
+        maxLevel: 6,
+        text: 'Material:  Lv2 x1.5, Lv4 x1.5, Lv6 x1.5',
+        textClassName: 'font-normal',
+      },
       {
         id: 'mission1',
         type: 'select',
