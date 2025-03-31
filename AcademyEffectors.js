@@ -543,37 +543,37 @@ academyEffectorPortal.pages.default.dataLinkage = {
     return playerData.shardMilestones[28]
   },
   get mission1() {
-    return playerData.research.mission[0]
+    return playerData.research[0]
   },
   get mission2() {
-    return playerData.research.mission[1]
+    return playerData.research[1]
   },
   get mission3() {
-    return playerData.research.mission[2]
+    return playerData.research[2]
   },
   get mission4() {
-    return playerData.research.mission[3]
+    return playerData.research[3]
   },
   get mission5() {
-    return playerData.research.mission[4]
+    return playerData.research[4]
   },
   get perfection1() {
-    return playerData.research.perfection[0]
+    return playerData.research[5]
   },
   get perfection2() {
-    return playerData.research.perfection[1]
+    return playerData.research[6]
   },
   get perfection3() {
-    return playerData.research.perfection[2]
+    return playerData.research[7]
   },
   get perfection4() {
-    return playerData.research.perfection[3]
+    return playerData.research[8]
   },
   get construction1() {
-    return playerData.research.construction[0]
+    return playerData.research[9]
   },
   get construction2() {
-    return playerData.research.construction[1]
+    return playerData.research[10]
   },
   get specialmats() {
     return playerData.diamonds.special.materials
