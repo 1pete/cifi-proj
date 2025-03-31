@@ -21,7 +21,7 @@ const sections = [
         style: { width: 80 },
       },
       { id: 'engineering', type: 'checkbox', label: 'Engineering Badge' },
-      { id: 'ouroboros', type: 'checkbox', label: 'Ouroboros Unlocked' },
+      { id: 'ouroboros', type: 'checkbox', label: 'Ouroboros Unlocked11111' },
       { id: 'test', type: 'checkbox', label: 'TEST' },
     ],
   },
