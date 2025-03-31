@@ -348,6 +348,16 @@ const sections = [
         type: 'number',
         label: 'Creation Gem Node #3 Bonus',
       },
+      //-------------------------------------------------------
+      {
+        id: 'wastamc',
+        type: 'number',
+        label: 'Wasta Mission Catalogue',
+        max: 1,
+        text: '/ 1',
+        isWastamc: true,
+      },
+      //-------------------------------------------------------
     ],
   },
 ]
