@@ -2,10 +2,10 @@ function GetMissionSpeedBonus() {
   let missionSpeedBonus = Math.pow(1.0311, playerData.loopMods.swarm)
   missionSpeedBonus *= Math.pow(
     1.05,
-    Math.floor((playerData.research.mission[2] + 1) / 2),
+    Math.floor((playerData.research[2] + 1) / 2),
   )
-  missionSpeedBonus *= (playerData.research.perfection[2] > 4) + 1
-  missionSpeedBonus *= (playerData.research.perfection[3] > 4) + 1
+  missionSpeedBonus *= (playerData.research[7] > 4) + 1
+  missionSpeedBonus *= (playerData.research[8] > 4) + 1
   if (playerData.academy.badges.engineering) missionSpeedBonus *= 2
   missionSpeedBonus *= Math.pow(1.1, playerData.loopMods.productivity)
   missionSpeedBonus *= 1 + 0.03 * (playerData.relics.relic3 || 0)
